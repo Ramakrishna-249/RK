@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>New Registratio</title>
+<style>
+body{font:14px Arial,sans-serif;background:#ffffe6;margin:0;color:#333}h1{background:#b3d5df;color:#34556a;font-size:22px;padding:12px;margin:0 0 18px}form{width:720px;padding:12px} .field{display:grid;grid-template-columns:170px 220px 1fr;align-items:center;margin-bottom:14px;gap:8px}input,select{box-sizing:border-box;width:100%;padding:5px}#name{width:245px}.captcha{background:#b4d8b1;letter-spacing:5px;padding:12px;color:#809c80}button{float:right}#status{clear:both;padding:12px}
+</style></head>
+<body><h1>New Registratio</h1>
+<form id="registration" novalidate>
+<div class="field"><label for="username">Choose User Id</label><input id="username" type="text" value="T$1Dw_5&amp;"><span>Enter User ID</span></div>
+<div class="field"><label for="password">Password</label><input id="password" type="password" value="hello123"><span>Enter Password</span></div>
+<div class="field"><label for="confirmPassword">Confirm Password</label><input id="confirmPassword" type="text" value="hello123"></div>
+<div class="field"><label for="name">Name</label><input id="name" value="Tester1.1 and Tester 1.2"></div>
+<div class="field"><label for="email">Email</label><input id="email" type="text"><small>(Requires verification. Will not be published.)</small></div>
+<div class="field"><label for="country">Country</label><select id="country"><option>India</option><option>USA</option><option>UK</option></select></div>
+<div class="field"><span class="captcha">7342</span><div><label for="verification">Enter verification number</label><input id="verification" value="r"></div></div>
+<button id="register" type="submit">Register</button><p id="status" role="status"></p>
+</form><script>
+document.getElementById('registration').addEventListener('submit', function(e){e.preventDefault();document.getElementById('status').textContent='Registration successful';});
+</script></body></html>
